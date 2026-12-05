@@ -1,0 +1,58 @@
+Mulai membaca gambar dan mengekstraksi fitur, mohon tunggu...
+
+==================================================
+HASIL EKSTRAKSI FITUR (SELESAI)
+==================================================
+Total gambar diproses : 200
+Gambar gagal dibaca   : 0
+Jumlah per kelas      : {'palsu': 150, 'asli': 50}
+File fitur tersimpan  : hasil_hitungan_fitur.csv
+
+[INFO SUKSES] Gambar hasil setiap tahapan telah disimpan di folder: 'hasil_proses/'
+[INFO SUKSES] Silakan buka folder tersebut dan screenshot untuk dimasukkan ke Slide Excel presentasi Anda.
+
+5 BARIS PERTAMA HASIL EKSTRAKSI:
+Nama_File  Pixel_Density  Cx_Norm  Cy_Norm  Edge_Density Label
+  A-1.jpg         0.0848   0.4938   0.4939        0.0393  asli
+ A-10.jpg         0.1288   0.4983   0.4866        0.0475  asli
+ A-11.jpg         0.1390   0.4341   0.4357        0.0461  asli
+ A-12.jpg         0.1250   0.4795   0.4333        0.0441  asli
+ A-13.jpg         0.1552   0.4444   0.4679        0.0441  asli
+
+RATA-RATA FITUR PER KELAS:
+       Pixel_Density  Cx_Norm  Cy_Norm  Edge_Density
+Label                                               
+asli          0.1429   0.4677   0.4658        0.0442
+palsu         0.0858   0.4828   0.4609        0.0450
+
+Data latih: 160 | Data uji: 40
+
+Confusion Matrix (baris = aktual, kolom = prediksi, urutan: asli=0, palsu=1)
+[[ 9  1]
+ [ 1 29]]
+TN (asli -> asli)   : 9
+FP (asli -> palsu)  : 1
+FN (palsu -> asli)  : 1
+TP (palsu -> palsu) : 29
+
+5 METRIK EVALUASI UTAMA (Kelas Positif = palsu)
+1. Accuracy     : 0.9500 (95.00%)
+2. Precision    : 0.9667 (96.67%)
+3. Recall       : 0.9667 (96.67%)
+4. Spesifisitas : 0.9000 (90.00%)
+5. F1-Score     : 0.9667 (96.67%)
+
+Classification Report (Rincian per Kelas)
+              precision    recall  f1-score   support
+
+        asli       0.90      0.90      0.90        10
+       palsu       0.97      0.97      0.97        30
+
+    accuracy                           0.95        40
+   macro avg       0.93      0.93      0.93        40
+weighted avg       0.95      0.95      0.95        40
+
+Bobot w        : [-2.5413863   0.02626353 -0.64142055  1.31450451]
+Intercept b    : 1.0169638506744358
+Mean (latih)   : [0.09937187 0.48059507 0.46133826 0.04444844]
+Std (latih)    : [0.03110369 0.0311122  0.03929799 0.00587188]
